@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+    
+}
+
+body{
+    background-color: rgb(162, 162, 248);
+}
+.Container{
+    width: 400px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.Container h3{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.Container input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.Container button{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(162, 162, 248);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
